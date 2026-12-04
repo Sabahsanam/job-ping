@@ -586,7 +586,8 @@
     "8026211",
     "8240487",
     "8370335",
-    "8385593"
+    "8385593",
+    "8266975"
   ],
   "Grafana Labs": [
     "6134276004",
@@ -808,7 +809,9 @@
     "https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
     "https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
     "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
-    "https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4"
+    "https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4",
+    "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+    "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b"
   ],
   "Deel": [],
   "Baseten": [],
@@ -995,7 +998,8 @@
     "Marketing---Franchise-Development-Manager--Temporary-_R027458",
     "Activision-2027-Summer-Internships---Analytics-Engineering_R028056",
     "Associate-Technical-Artist--Contract-_R028245",
-    "Analytics-Engineer_R027920"
+    "Analytics-Engineer_R027920",
+    "Rendering-Engineer---Methodical-Games_R028457"
   ],
   "Naughty Dog": [
     "6139154004",
@@ -1343,7 +1347,8 @@
     "105597",
     "106988",
     "106984",
-    "108303"
+    "108303",
+    "108502"
   ],
   "ATLUS / SEGA of America": [
     "196629"
@@ -2187,7 +2192,10 @@
     "1970393557114471",
     "1970393557109843",
     "1970393557113413",
-    "1970393557075461"
+    "1970393557075461",
+    "1970393557113272",
+    "1970393557113844",
+    "1970393557076338"
   ],
   "MongoDB": [
     "8106084",
@@ -2394,7 +2402,8 @@
     "274923559029",
     "274923559039",
     "274923665651",
-    "274923791064"
+    "274923791064",
+    "274923824324"
   ],
   "Pinterest": [
     "7816424",
@@ -4617,7 +4626,9 @@
     "210812161",
     "210813814",
     "210814179",
-    "210814342"
+    "210814342",
+    "210810021",
+    "210812966"
   ],
   "Mastercard": [
     "Product-Manager--Technical-II_R-288436",
@@ -4705,7 +4716,9 @@
     "Systems-Engineer-I_R81599-1",
     "Software-Engineer-II---CRM_R81671",
     "Software-Engineer-I---CRM_R82448",
-    "Program-Manager---On-Site--Minneapolis--MN_R82674-1"
+    "Program-Manager---On-Site--Minneapolis--MN_R82674-1",
+    "Associate-Product-Manager---US-Marketing---Hernia-Repair_R79524-1",
+    "Implementation-Engineer--Endoscopy-_R83256-2"
   ],
   "Oracle": [
     "335848",
@@ -5129,7 +5142,8 @@
     "25019854",
     "25016332",
     "25016337",
-    "25020648"
+    "25020648",
+    "25016327"
   ],
   "Vercel": [
     "6020852004",
@@ -5500,6 +5514,7 @@
     "1218965",
     "1218382",
     "1218966",
-    "1215995"
+    "1215995",
+    "1218496"
   ]
 }
