@@ -419,7 +419,8 @@
     "8349916",
     "8415553",
     "8415139",
-    "8433778"
+    "8433778",
+    "8460679"
   ],
   "Robinhood": [
     "8114351",
@@ -1360,7 +1361,8 @@
     "93258",
     "102468",
     "93016",
-    "96395"
+    "96395",
+    "93073"
   ],
   "ATLUS / SEGA of America": [
     "196629"
@@ -2241,7 +2243,10 @@
     "1970393557114261",
     "1970393557096185",
     "1970393557056106",
-    "1970393557114695"
+    "1970393557114695",
+    "1970393557078045",
+    "1970393557114113",
+    "1970393557078476"
   ],
   "MongoDB": [
     "8106084",
@@ -2274,7 +2279,8 @@
     "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947",
     "https://jobs.ashbyhq.com/notion/06c2599d-4dd5-4f97-843f-7194b546f042",
     "https://jobs.ashbyhq.com/notion/0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f",
-    "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d"
+    "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+    "https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4"
   ],
   "Okta": [
     "8097799",
@@ -2698,7 +2704,8 @@
     "446722496170",
     "446722203603",
     "446722545495",
-    "446722445757"
+    "446722445757",
+    "446721139475"
   ],
   "Scopely": [
     "5301857008",
@@ -4228,7 +4235,74 @@
     "Missions-Integration-Project-Coordinator_R0253593",
     "SEME-Project-Manager_R0253585",
     "UAV-Software-Engineer_R0241711",
-    "Site-Reliability-Engineer--Mid_R0250664-1"
+    "Site-Reliability-Engineer--Mid_R0250664-1",
+    "Financial-Management-Data-Engineer_R0254746",
+    "Scientific-Software-Engineer_R0254902",
+    "IT-Project-Manager_R0254954-1",
+    "Data-Scientist_R0254840",
+    "University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0254672",
+    "Software-Engineer--Mid_R0254891",
+    "Software-Engineer--Mid_R0254998",
+    "Business-Analyst_R0254960",
+    "Systems-Engineer--Mid_R0254921",
+    "Data-Scientist_R0254829",
+    "Transportation-Infrastructure-Program-Analyst_R0254946",
+    "AV-Systems-Engineer_R0254856-1",
+    "Optical-Systems-Engineer_R0254882",
+    "Systems-Engineer_R0254871-1",
+    "UUV-Systems-Engineer_R0254396",
+    "Platform-DevOps-Engineer_R0254524",
+    "Computer-Systems-Engineer-and-Architect_R0254809",
+    "DevOps-Engineer_R0254776",
+    "Cloud-Engineer_R0254805",
+    "Systems-Engineer_R0254807",
+    "Data-Scientist_R0254797",
+    "Full-Stack-Developer_R0254611",
+    "Data-Analyst--Mid_R0254761",
+    "Cyber-Systems-Engineer_R0254755",
+    "Cyber-Range-and-AI-Engineer_R0254753",
+    "Software-Engineer_R0254748",
+    "Cyber-Systems-Engineer_R0254727",
+    "Data-Engineer_R0254725",
+    "Zero-Trust-Program-Manager_R0254781",
+    "Cloud-DevOps-Engineer_R0254730",
+    "Business-Analyst_R0253875",
+    "Embedded-Software-Engineer_R0254706",
+    "Data-Scientist--Mid_R0254670",
+    "CNO-Software-Engineer_R0236198",
+    "Software-Developer--Mid_R0254573",
+    "Software-Developer--Mid_R0254574",
+    "Data-Scientist_R0254615",
+    "Software-Developer_R0254360-1",
+    "Data-Scientist_R0254631",
+    "Data-Scientist_R0254628",
+    "Software-Engineer_R0254393",
+    "Palantir-Data-Engineer_R0254625",
+    "Power-Platform-Business-Analyst---Developer_R0254584",
+    "Data-Engineer---SQL-Developer_R0254540",
+    "Data-Scientist--Mid_R0254606",
+    "Logistics-Data-Analyst_R0254542",
+    "Special-Missions-Software-Engineer_R0254525",
+    "Data-Engineer_R0254477",
+    "Logistics-Data-Analyst_R0254466",
+    "AI-and-ML-Software-Engineer_R0254518",
+    "Data-Scientist_R0254485",
+    "F-35-IT-Project-Manager_R0254327-1",
+    "MLOps-Engineer_R0254445",
+    "C---Software-Engineer--Junior_R0254438",
+    "Systems-Engineer_R0254407",
+    "Software-Engineer_R0254410",
+    "Data-Scientist_R0254402-1",
+    "Cloud-Migration-Product-Owner_R0254378",
+    "Cloud-Migration-Product-Owner_R0254380",
+    "IT-Project-Manager_R0254404",
+    "Cloud-Migration-Product-Owner_R0254017",
+    "DevOps-Engineer_R0253954",
+    "Kubernetes-Infrastructure-Engineer_R0254400",
+    "IT-Planning-Tools-Solution-Architect---Product-Manager_R0254387",
+    "Application-Developer--Mid_R0254374",
+    "Full-Stack-Developer_R0254314-1",
+    "Data-Scientist_R0254319"
   ],
   "Cadence": [
     "Business-Systems-Analyst_R53408-2",
@@ -4712,7 +4786,10 @@
     "210814319",
     "210814401",
     "210814901",
-    "210813591"
+    "210813591",
+    "210811792",
+    "210815267",
+    "210815314"
   ],
   "Mastercard": [
     "Product-Manager--Technical-II_R-288436",
@@ -5096,7 +5173,9 @@
     "353368",
     "336786",
     "352458",
-    "352978"
+    "352978",
+    "353297",
+    "353459"
   ],
   "Paramount": [
     "1385076300",
@@ -5617,6 +5696,10 @@
     "1218395",
     "1209939",
     "1213649",
-    "1219086"
+    "1219086",
+    "1217245",
+    "1215876",
+    "1218917",
+    "1218991"
   ]
 }
